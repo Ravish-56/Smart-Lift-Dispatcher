@@ -14,7 +14,7 @@ except:
 cap = cv2.VideoCapture(0)
 
 # --- CONFIGURATION ---
-API_KEY = "2z65F5xztTwfhUH6Ox2K"
+API_KEY = ""
 MODEL_ID = "my-first-project-silig/6"
 URL = f"https://detect.roboflow.com/{MODEL_ID}?api_key={API_KEY}&confidence=20"
 
