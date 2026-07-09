@@ -4,7 +4,7 @@ import base64
 import time
 
 # --- 1. CONFIGURATION ---
-API_KEY = "5QmyATk42o1gdKeZ4zC3" 
+API_KEY = "" 
 MODEL_ID = "smart-lift-dispatcher/1"
 URL = f"https://detect.roboflow.com/{MODEL_ID}?api_key={API_KEY}"
 
