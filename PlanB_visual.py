@@ -3,7 +3,7 @@ import cv2
 
 # --- 1. SETUP ROBFLOW ---
 # This uses the 'roboflow' library you just successfully installed
-rf = Roboflow(api_key="2z65F5xztTwfhUH6Ox2K")
+rf = Roboflow(api_key="")
 project = rf.workspace().project("my-first-project-silig")
 model = project.version(6).model
 
