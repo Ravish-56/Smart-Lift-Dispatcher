@@ -5,7 +5,7 @@ import threading
 from roboflow import Roboflow
 
 # --- 1. CONFIGURATION ---
-API_KEY = "2z65F5xztTwfhUH6Ox2K"
+API_KEY = ""
 PROJECT_ID = "my-first-project-silig"
 VERSION = 9
 
